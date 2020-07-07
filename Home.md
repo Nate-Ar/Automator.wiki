@@ -6,11 +6,11 @@ You will have to use pip to set this up so if you dont have it set up you will n
 
 Pip Installed
 
-![](https://i.imgur.com/2l6nouK.png)
+![](https://i.imgur.com/kcI92zt.png)
 
 Pip Not Installed
 
-![](https://i.imgur.com/OREqZx7.png)
+![](https://i.imgur.com/DLMT7QD.png)
 
 Pip Setup - https://www.youtube.com/watch?v=cm6WDGAzDPM
 
