@@ -11,6 +11,7 @@ Pip Installed
 Pip Not Installed
 
 ![](https://i.imgur.com/OREqZx7.png)
+
 Pip Setup - https://www.youtube.com/watch?v=cm6WDGAzDPM
 
 Now once your have pip ready now its time to install the pynput module<br>
