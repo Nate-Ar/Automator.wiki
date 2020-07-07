@@ -1,4 +1,3 @@
-# Games Tested
 
 Compatible ![](https://i.imgur.com/Kd4kfsZ.png) ,
 Glichy ![](https://i.imgur.com/ssG0sGK.png) ,
